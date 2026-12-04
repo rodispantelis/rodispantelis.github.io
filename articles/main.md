@@ -17,8 +17,7 @@ generation. Unfortunately, these methods often introduce bias, alter
 genuine underlying signal dynamics, or invent events that simply didn't
 happen.
 
-A study by [P. Rodis (2026)](https://rdcu.be/fpt2v)
-[@rodis2026transformer], published in the International Journal of Data
+A study by [P. Rodis (2026)](https://rdcu.be/fpt2v), published in the International Journal of Data
 Science and Analytics, offers a powerful alternative. It introduces a
 Transformer Autoencoder with Local Attention engineered to learn
 structural patterns directly from sparse and irregular time series,
@@ -52,17 +51,17 @@ series:
   introduce unnecessary noise, underestimating the localized structural
   anomalies that actually matter.
 
-- **Computational Overhead.** Full self-attention incurs $$O(N^2)$$
+- **Computational Overhead.** Full self-attention incurs O(N<sup>2</sup>)
   computational complexity, which is heavily taxing on long sequences.
 
 Local attention models solve these by restricting the self-attention
 computation to a predefined local temporal window $w$ around each
 sequence index $i$. To handle the edges of the time series, the window
 boundaries are dynamically scaled. The attention window starts at
-$\max(0, i - \lfloor w/2 \rfloor)$ and ends at
-$\min(\vert{}x\vert{}, i + \lfloor w/2 \rfloor + 1)$.
+$$\max(0, i - \lfloor w/2 \rfloor)$$ and ends at
+$$\min(\vert{}x\vert{}, i + \lfloor w/2 \rfloor + 1)$$.
 
-By applying a mask that zeros out the attention scores ($QK^T$) outside
+By applying a mask that zeros out the attention scores ($$QK^T$$) outside
 this local window before the softmax operation, the model is forced to
 focus on immediate temporal neighbors. This acts as a highly
 discriminative feature extractor.
