@@ -1,9 +1,6 @@
 # Analyzing Sparse and Irregular Time Series using Transformers
 
-<figure id="fig:flowchart" data-latex-placement="htbp">
-<img src="./Gemini_Image.png" />
-<figcaption>AI generated.</figcaption>
-</figure>
+
 
 If you have ever worked with real-world sequential data you know that
 they are rarely clean. Real-world datasets are notoriously plagued by
@@ -24,6 +21,11 @@ structural patterns directly from sparse and irregular time series,
 circumventing the need for synthetic interpolation. Here is how it
 completely rethinks data normalization and how it performs on a massive,
 highly imbalanced real-world dataset.
+
+<figure id="fig:flowchart" data-latex-placement="htbp">
+<img src="./Gemini_Image.png" />
+<figcaption>AI generated.</figcaption>
+</figure>
 
 ## The Local Attention Autoencoder Framework: Architecture Breakdown 
 
