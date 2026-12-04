@@ -26,7 +26,7 @@ highly imbalanced real-world dataset.
 <img src="./Gemini_Image.png" />
 <figcaption>
   <div align="right">
-*AI generated image.*
+<i>AI generated image</i>
 </div></figcaption>
 </figure>
 
