@@ -53,7 +53,7 @@ series:
   introduce unnecessary noise, underestimating the localized structural
   anomalies that actually matter.
 
-- **Computational Overhead.** Full self-attention incurs O(N<sup>2</sup>)
+- **Computational Overhead.** Full self-attention incurs $$O(N^2)$$
   computational complexity, which is heavily taxing on long sequences.
 
 Local attention models solve these by restricting the self-attention
