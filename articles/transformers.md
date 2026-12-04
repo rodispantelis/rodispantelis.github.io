@@ -24,7 +24,10 @@ highly imbalanced real-world dataset.
 
 <figure id="fig:flowchart" data-latex-placement="htbp">
 <img src="./Gemini_Image.png" />
-<figcaption>AI generated.</figcaption>
+<figcaption>
+  <div align="right">
+*AI generated image.*
+</div></figcaption>
 </figure>
 
 ## The Local Attention Autoencoder Framework: Architecture Breakdown 
