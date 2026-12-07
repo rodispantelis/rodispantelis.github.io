@@ -153,6 +153,5 @@ within the messy reality of the data itself.
 
 
 
-[P. Rodis. Transformer autoencoder with local attention for sparse and irregu-
-lar time series with application on risk estimation. International Journal of Data
+[P. Rodis. Transformer autoencoder with local attention for sparse and irregular time series with application on risk estimation. International Journal of Data
 Science and Analytics 22(1), 201 (2026).](https://rdcu.be/fpt2v)
